@@ -1,0 +1,177 @@
+.MainDiv{
+        background-color: rgb(228, 228, 228);
+        height: 100vh;
+}
+.logo img{
+    height: 90px;
+    width: 90px;
+    border-radius: 50%;
+    /* margin-top: 20px; */
+    /* margin-left: 20px; */
+}
+.header{
+    background-color: rgb(8, 8, 51);
+    padding: 15px;
+}
+.logo{
+    display: flex;
+    align-items: center;
+}
+.logo h1{
+    margin-left: 20px;
+    color: white;
+}
+.bodyDiv{
+    background-color: rgb(228, 228, 228);
+    height: 520px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.textdiv h5{
+    color: rgb(112, 112, 112);
+}
+.text button{
+    margin-left: 70px;
+    margin-top: 20px;
+    padding: 10px;
+    outline: none;
+    background-color: rgb(4, 76, 104);
+    color: white;
+    border-radius: 10px;
+}
+.pageWrapper {
+    height: 100vh;
+    width: 100%;
+    background-color: #ccc;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.resultSheet {
+    background-color: white;
+    width: 500px;
+    height: 500px;
+    border-radius: 10px;
+    padding: 10px;
+}
+.F_logo img{
+    height: 60px;
+    width: 60px;
+    border-radius: 50%;
+
+}
+.F_logo{
+    display: flex;
+    align-items: center;
+}
+.F_logo h5{
+    margin-left: 20px;
+}
+.First_Line{
+    display: flex;
+    margin-top: 25px;
+    gap: 11px;
+}
+.h4Text{
+    margin-top: 10px;
+}
+.resultSheet button{
+    margin-top: 40px;
+    padding: 5px;
+    font-size: 18px;
+    border-radius: 10px;
+    width: 400px;
+    margin-left: 40px;
+    color: white;
+    outline: none;
+    background-color: rgb(1, 1, 31);
+}
+.resultSheet h2{
+    line-height: 1.2;
+}
+.resultSheet{
+    padding-top: 20px;
+/* padding: 10px; */
+    align-content: center;
+}
+
+.resultCard{
+    background-color: white;
+    width: 800px;
+    height: 500px;
+    border-radius: 10px;
+    padding: 10px;
+}
+.pageWrapperCard{
+  height: 100vh;
+    width: 100%;
+    background-color: #ccc;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;   
+}
+.resultCard h2{
+    text-align: center;
+    color: rgb(2, 2, 27)2, 2, 73;
+    padding: 10px;
+    margin-top: 20px;
+    font-weight: 700;
+}
+.C_logo img{
+    height: 60px;
+    width: 60px;
+    border-radius: 50%;
+
+}
+.C_logo{
+    display: flex;
+    align-items: center;
+}
+.C_logo h3{
+    margin-left: 10px;
+}
+
+.resultCard button{
+    margin-top: 20px;
+    padding: 5px;
+    font-size: 18px;
+    border-radius: 10px;
+    width: 300px;
+    margin-left: 250px;
+    color: white;
+    outline: none;
+    background-color: rgb(1, 1, 31);
+}
+.resultCard h4{
+    text-align: start;
+    color:black;
+    padding: 10px;
+    margin-top: 30px;
+    line-height: 1.4;
+    /* font-weight: 500; */
+}
+.stamp img{
+    height: 100px;
+    width: 100px;
+    border-radius: 50%;
+    margin-left: 600px;
+}
+@media print {
+    body * {
+        visibility: hidden;
+    }
+
+    .resultCard, .resultCard * {
+        visibility: visible;
+    }
+
+    .resultCard {
+        position: absolute;
+        left: 0;
+        top: 0;
+    }
+}
